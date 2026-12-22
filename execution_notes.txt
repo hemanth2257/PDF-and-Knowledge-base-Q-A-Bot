@@ -1,0 +1,3 @@
+FAQ retrieval tests were executed in the build environment. See ../evaluation.csv for observed results.
+PDF extraction: executed; inspect rendered PDF and extracted text manually
+The PDF visual comparison is a manual check: open the generated PDF and compare both pages to pdf_extracted_text.txt.

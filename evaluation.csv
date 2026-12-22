@@ -1,0 +1,8 @@
+test_id,test_input,expected_source_or_behavior,actual_result,status
+Q01,What are the library opening hours?,LIBRARY_HOURS,LIBRARY_HOURS,PASS
+Q02,How many books can I borrow?,BORROWING_RULES,BORROWING_RULES,PASS
+Q03,What should I bring to the exam?,EXAM_FAQ,EXAM_FAQ,PASS
+Q04,How do I apply for leave?,LEAVE_HANDBOOK,LEAVE_HANDBOOK,PASS
+Q05,   ,EMPTY,empty list returned,PASS
+Q06,Where can I renew a reserved book?,BORROWING_RULES,BORROWING_RULES,PASS
+Q07,Tell me about the weather on Mars,FALLBACK,I could not find this in the local FAQ documents. Please contact the library or Examination Cell.,PASS

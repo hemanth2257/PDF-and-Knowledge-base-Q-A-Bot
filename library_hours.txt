@@ -1,0 +1,4 @@
+LIBRARY HOURS
+The fictional Central Learning Library is open Monday to Friday from 9:00 AM to 6:00 PM.
+On Saturday, it is open from 10:00 AM to 2:00 PM. The library is closed on Sundays and public holidays.
+Students must show their college identity card to borrow books.

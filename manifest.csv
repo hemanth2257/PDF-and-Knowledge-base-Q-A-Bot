@@ -1,0 +1,5 @@
+filename,source_id,publication_date,allowed_audience,extraction_status
+library_hours.txt,LIB-HOURS-01,2026-12-01,students;staff,pending
+borrowing_rules.txt,LIB-BORROW-01,2026-12-01,students;staff,pending
+exam_faq.txt,EXAM-FAQ-01,2026-12-01,students;staff,pending
+leave_handbook.txt,HANDBOOK-LEAVE-01,2026-12-01,students;staff,pending

@@ -1,0 +1,5 @@
+BOOK BORROWING RULES
+A registered student may borrow up to three books at a time.
+The normal borrowing period is fourteen days. A book may be renewed once if nobody has reserved it.
+A late return fee of 2 fictional credits per day applies after the due date.
+Reference books must be used inside the library.

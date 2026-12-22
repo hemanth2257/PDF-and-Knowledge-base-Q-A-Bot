@@ -1,0 +1,20 @@
+[
+  {
+    "chunk_id": "C001",
+    "source_id": "LIB-HOURS-01",
+    "page": 1,
+    "text": "The library is open Monday to Friday from 9:00 AM to 6:00 PM."
+  },
+  {
+    "chunk_id": "C002",
+    "source_id": "LIB-BORROW-01",
+    "page": 1,
+    "text": "A registered student may borrow up to three books at a time for fourteen days."
+  },
+  {
+    "chunk_id": "C003",
+    "source_id": "EXAM-FAQ-01",
+    "page": 1,
+    "text": "The hall ticket and college identity card must be brought to every examination."
+  }
+]
